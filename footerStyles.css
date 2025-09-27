@@ -1,0 +1,77 @@
+footer{
+    font-family: arial;
+    background-color: #eeeeee;
+    height: 300px;
+    width: 1256px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:185px;
+}
+
+#logoFooter{
+    margin-right: -190px;
+}
+
+#logoFooter img{
+    margin-top: 10px;
+    margin-left: 0px;
+    height: 80px;
+    width: 80px;
+}
+
+#logoFooter p{
+    font-size: 16px;
+    height: 60px;
+    width: 300px;
+}
+
+
+footer .heading ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 0px;
+    height: 200px;
+}
+
+footer .heading ul li{
+    font-size: 16px;
+    list-style: none;
+    gap: 0px;
+    padding: 0px;
+}
+
+footer .heading ul li h1{
+    font-size: 16px;
+}
+
+footer #connect{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 0px;
+    margin-right: 80px;
+    height: 200px;
+}
+
+footer #connect h1{
+    font-size: 16px;
+}
+
+footer #connect #bolas{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+
+footer #connect #bolas p{
+    background-color:#c0c0c0;
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+
+}

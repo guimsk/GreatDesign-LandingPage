@@ -1,0 +1,30 @@
+header{
+    
+    height: 80px;
+    width: 1256px;
+    background-color: white;
+    padding: 0px;
+    margin: 0px;
+    margin-top: -10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#logoInicial{
+    background-color: white;
+    height: 80px;
+    width: 230px;
+    margin-left: 40px;
+
+}
+
+#logoInicial img{
+    margin-top: 10px;
+    margin-left: 0px;
+    height: 60px;
+    width: 60px;
+
+}

@@ -1,0 +1,39 @@
+#layer6{
+    font-family: arial;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+    width: 1256px;
+    background-color: white;
+}
+
+#layer6 #information{
+    background-color: rgb(17, 17, 17);
+    height: 100px;
+    width: 1120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    
+}
+
+#layer6 #information #texto{
+    width:850px;
+    display: flex;
+    justify-content:left;
+    flex-direction: column;
+    color: white; 
+}
+
+#layer6 #information #texto h1{
+    margin-bottom: 0px;
+ 
+}
+
+#layer6 #information #texto h2{
+    margin-top: 0px;
+    font-weight: normal;
+    font-size: 20px;
+}

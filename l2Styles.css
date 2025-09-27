@@ -1,0 +1,118 @@
+#layer2{
+    background-color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:0px;
+    font-family: arial;
+    width: 1256px;
+    height: 900px;
+    margin-bottom: -150px;
+}
+
+#layer2  h1 {
+    margin-top: 120px;
+}
+
+#layer2  ul {
+    list-style: none;
+    gap: 0px;
+    padding: 0px;
+    margin-top: 0px;
+}
+
+#layer2  ul li{
+    list-style: none;
+    gap: 0px;
+    padding: 0px;
+    margin-top: 0px;
+    height: 10px;
+}
+
+#layer2 #l2Footer{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap:40px;
+}
+#layer2 #l2Direita{
+    height: 720px;
+    width: 628px;    
+}
+
+#layer2  #l2Direita ul li{
+    list-style:url(green-check.png);
+    gap: 0px;
+    padding: 0px;
+    margin-top: 0px;
+    text-align: left;
+    height: 50px;
+    width: 490px;
+    font-size: 20px;
+
+}
+
+#layer2  #l2Direita ul{
+    margin-left: 20px;
+
+}
+
+#layer2 #l2Esquerda{
+    color:white;
+    height:350px;
+    width: 628px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:10px;
+    margin-bottom: 0px;
+}
+
+#layer2 #l2Esquerda #l2EsquerdaHeader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+
+#layer2 #l2Esquerda #l2EsquerdaHeader h1{
+    background-color: #c0c0c0;
+    width: 290px;
+    height: 250px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#layer2 #l2Esquerda #l2EsquerdaHeader h2{
+
+    margin-top: 185px;
+    background-color: #c0c0c0;
+    width: 155px;
+    height: 205px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ #layer2 #l2Esquerda #l2EsquerdaFooter h1{
+    margin-top: -20px;
+    padding-top: 0px;
+    background-color: #c0c0c0;
+    width: 245px;
+    height: 185px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#layer2 #l2Esquerda #l2EsquerdaFooter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+

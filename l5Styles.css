@@ -1,0 +1,57 @@
+#layer5{
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    font-family: arial;
+    height: 650px;
+    width: 1256px;
+
+}
+
+#layer5 h1{
+    
+    margin-bottom: -5px;
+   
+}
+
+#layer5 #latestBlog{
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px
+
+}
+
+#layer5 #latestBlog h1{
+    background-color: #c0c0c0;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 365px;
+    height: 230;
+}
+
+
+#layer5 .blog h2{
+    font-size: 18px;
+    
+}
+
+#layer5 .blog h3{
+    margin-right: 30px;
+    margin-bottom: 30px;
+    font-weight: normal;
+    font-size: 16px;
+}
+
+#layer5 .blog h4{
+    font-weight: normal;
+    font-size: 16px;
+    margin-bottom: 50px;
+}

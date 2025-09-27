@@ -1,0 +1,57 @@
+#layer3{
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-family: arial;
+    width: 1256px;
+}
+
+#layer3 h1{
+    margin-top: 60px;
+    margin-left: 300px;
+    margin-right: 300px;
+    text-align: center;
+    margin-bottom: -10px;
+}
+
+#layer3 h2{
+
+    margin-left: 250px;
+    margin-right: 250px;
+    text-align: center;
+    font-weight: normal;
+    font-size: 20px;
+}
+
+#layer3 #numeros{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:70px;
+    margin-top: 20px;
+    margin-bottom: -100px;
+}
+
+#layer3 .estatistica{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+}
+
+#layer3 h3{
+    background-color: #c0c0c0;
+    color:white;
+    width: 1160;
+    height: 645;
+
+    font-size: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

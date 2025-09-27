@@ -1,0 +1,64 @@
+body{
+    font-family: arial;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width:  1684;
+    background-color: #d1d1d1;
+}
+
+body .linkPreto{
+    background-color: black;
+    color: white;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100px;
+    height: 60px;
+}
+
+body .linkBranco{
+    background-color: white;
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100px;
+    height: 60px;
+}
+
+body .buttonPreto{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 150px;
+    height: 60px;
+}
+
+body .buttonPreto p{
+    font-size: 16px;
+}
+
+body .buttonBranco{
+    background-color: white;
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 150px;
+    height: 60px;
+}
+
+body .buttonBranco p{
+    font-size: 16px;
+}
