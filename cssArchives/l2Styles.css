@@ -42,7 +42,7 @@
 }
 
 #layer2  #l2Direita ul li{
-    list-style:url(green-check.png);
+    list-style:url(../resources/green-check.png);
     gap: 0px;
     padding: 0px;
     margin-top: 0px;
